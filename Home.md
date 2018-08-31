@@ -1,1 +1,2 @@
-file:///home/fabricio/Documentos/Screenshot%20(3).png
+
+file:///home/fabricio/Documentos/proxy.png
